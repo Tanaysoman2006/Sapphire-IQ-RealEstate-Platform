@@ -1,0 +1,2 @@
+export type Property = { _id:string; title:string; city:string; locality:string; price:number; beds:number; baths:number; area:number; type:'Apartment'|'Villa'|'Penthouse'; purpose:'Buy'|'Rent'; image:string; images:string[]; tag?:string; verified?:boolean; description:string; amenities:string[]; owner:string };
+export type Appointment = { _id:string; propertyId:string; propertyTitle:string; propertyImage:string; date:string; time:string; status:'pending'|'confirmed'|'cancelled'; user:string };

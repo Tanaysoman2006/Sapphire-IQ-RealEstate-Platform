@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://nestara.example/</loc></url>
+  <url><loc>https://nestara.example/search</loc></url>
+  <url><loc>https://nestara.example/dashboard</loc></url>
+  <url><loc>https://nestara.example/login</loc></url>
+  <url><loc>https://nestara.example/register</loc></url>
+</urlset>
